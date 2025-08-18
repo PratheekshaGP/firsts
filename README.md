@@ -1,4 +1,4 @@
 # firsts
 My first Git Repository
 <hr>
-Author: Pratheeksha G
+Author: Pratheeksha G(BE)
